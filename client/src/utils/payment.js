@@ -1,4 +1,3 @@
-
 import axios from "axios";
 const backendUrl = import.meta.env.VITE_BACKEND_URL;
 
@@ -38,7 +37,7 @@ export const purchasePlan = async (planId, token) => {
             { planId },
             {
                 headers: {
-                    Authorization: `Bearer ${token}`
+                    Authorization: token
                 }
             }
         );
@@ -69,7 +68,7 @@ export const purchasePlan = async (planId, token) => {
                         response,
                         {
                             headers: {
-                                Authorization: `Bearer ${token}`
+                                Authorization: token
                             }
                         }
                     );

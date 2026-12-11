@@ -13,7 +13,7 @@ export const textMessageController = async (req, res) => {
   try {
     const userId = req.user._id;
 
-    Check 
+    
     
     if (req.user.credits < 1) {
       return res.json({
@@ -115,6 +115,7 @@ export const imageMessageController = async (req, res) => {
       `${process.env.IMAGEKIT_URL_ENDPOINT}/ik-genimg-prompt-${encodedPrompt}/AKzora AI/${Date.now()}.png?tr=w-800,h-800`;
 
     // 6. Generate image and handle intermediate response
+    
     let aiImageResponse;
     let imageReady = false;
 
